@@ -85,4 +85,6 @@ Swagger可以配合Oidc，直接在Swagger UI上登录账户并携带token来测
 
 ### Provider Type
 
-提供了四种`ProviderType`，分别是`Memory`, `Mysql` , `Sqlite` , `SqlServer`. 不同数据库对应的数据库链接字符串位于`ConnectionStrings`配置项。
+提供了四种`ProviderType`，分别是`Memory`, `Mysql` , `Sqlite` , `SqlServer`， 填别的会抛异常. 
+
+不同数据库对应的数据库链接字符串位于`ConnectionStrings`配置项。
